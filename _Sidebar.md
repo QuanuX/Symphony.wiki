@@ -1,7 +1,7 @@
 <!-- BEGIN Symphony DeepWiki index -->
 [Symphony Wiki home](https://github.com/QuanuX/Symphony/wiki/Home)
 
-- [1 Overview](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Overview)
+- [1 Overview](https://github.com/QuanuX/Symphony/wiki/Home)
   - [1.1 Repository Layout and Module Taxonomy](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Repository-Layout-and-Module-Taxonomy)
   - [1.2 Getting Started and First Run](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Getting-Started-and-First-Run)
 - [2 Knowledge Governance Vectors](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Knowledge-Governance-Vectors)
@@ -38,4 +38,6 @@
   - [8.3 Beta Readiness and Launch Operations](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Beta-Readiness-and-Launch-Operations)
   - [8.4 CI Workflows and CodeQL Security Analysis](https://github.com/QuanuX/Symphony/wiki/DeepWiki-CI-Workflows-and-CodeQL-Security-Analysis)
 - [9 Glossary](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Glossary)
+
+[View on DeepWiki](https://deepwiki.com/QuanuX/Symphony)
 <!-- END Symphony DeepWiki index -->

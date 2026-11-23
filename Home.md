@@ -1,44 +1,115 @@
 <!-- BEGIN Symphony DeepWiki index -->
 <!-- DeepWiki snapshot 6c4f4d8de80a4987e4e32bc095c065c64bd12722eaa15039839aefe5f9f12b50 citation-commit 1033d7c8c06d812724ae99dcf91030638c710cad -->
-## Symphony documentation
 
-Explore Symphony’s architecture, tools, and release process. These pages are synchronized from [DeepWiki](https://deepwiki.com/QuanuX/Symphony).
+# Overview
 
-- [1 Overview](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Overview)
-  - [1.1 Repository Layout and Module Taxonomy](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Repository-Layout-and-Module-Taxonomy)
-  - [1.2 Getting Started and First Run](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Getting-Started-and-First-Run)
-- [2 Knowledge Governance Vectors](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Knowledge-Governance-Vectors)
-  - [2.1 SKVI: Source Knowledge Vector Index](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SKVI-Source-Knowledge-Vector-Index)
-  - [2.2 SCLV: Change Log Vector Ledger](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SCLV-Change-Log-Vector-Ledger)
-  - [2.3 SSFV Feature Registry and Feature Administration Profile](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SSFV-Feature-Registry-and-Feature-Administration-Profile)
-  - [2.4 SODV Publication Truth and symphony-validator](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SODV-Publication-Truth-and-symphony-validator)
-- [3 SBV: Simulation and Backtest Engine](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SBV-Simulation-and-Backtest-Engine)
-  - [3.1 Engine Architecture: dispatch, result sealing, experiments](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Engine-Architecture-dispatch-result-sealing-experiments)
-  - [3.2 Datasets, Partitioned Results, and Resource Admission](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Datasets-Partitioned-Results-and-Resource-Admission)
-  - [3.3 SBV Clients, Schemas and Qualification](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SBV-Clients-Schemas-and-Qualification)
-- [4 qxctl Administrative CLI](https://github.com/QuanuX/Symphony/wiki/DeepWiki-qxctl-Administrative-CLI)
-  - [4.1 Command Registry and CommandSpec Model](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Command-Registry-and-CommandSpec-Model)
-  - [4.2 Knowledge Engine Bindings and Install Receipts](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Knowledge-Engine-Bindings-and-Install-Receipts)
-  - [4.3 Lifecycle Apply: Planning and Convergence](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Lifecycle-Apply-Planning-and-Convergence)
-  - [4.4 SOV Remote Carriers: SSH and Transport Profiles](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SOV-Remote-Carriers-SSH-and-Transport-Profiles)
-- [5 Security: Identity, Credentials and Audit](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Security-Identity-Credentials-and-Audit)
-  - [5.1 SSIAG Daemon: Server, Credential Admission and Dispatch](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SSIAG-Daemon-Server-Credential-Admission-and-Dispatch)
-  - [5.2 Platform Credential Providers](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Platform-Credential-Providers)
-  - [5.3 STAV Append Authority and Package Lifecycle](https://github.com/QuanuX/Symphony/wiki/DeepWiki-STAV-Append-Authority-and-Package-Lifecycle)
-- [6 Domain Vector Engines and Adapters](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Domain-Vector-Engines-and-Adapters)
-  - [6.1 SQV: Quantitative Data Vectors](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SQV-Quantitative-Data-Vectors)
-  - [6.2 SHV and SCV: Hardware and Source Knowledge Graphs](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SHV-and-SCV-Hardware-and-Source-Knowledge-Graphs)
-  - [6.3 SNV Node Engines and Observers](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SNV-Node-Engines-and-Observers)
-  - [6.4 SOV Cloudflare Adapter](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SOV-Cloudflare-Adapter)
-  - [6.5 Broker Adapters and Shared Libraries](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Broker-Adapters-and-Shared-Libraries)
-- [7 Build, Packaging and Release Engineering](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Build-Packaging-and-Release-Engineering)
-  - [7.1 CMake Infrastructure and Install Receipts](https://github.com/QuanuX/Symphony/wiki/DeepWiki-CMake-Infrastructure-and-Install-Receipts)
-  - [7.2 MVP Dependency Map and Installed Projection](https://github.com/QuanuX/Symphony/wiki/DeepWiki-MVP-Dependency-Map-and-Installed-Projection)
-  - [7.3 Release Candidates, Delivery Sets and Signing](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Release-Candidates-Delivery-Sets-and-Signing)
-- [8 Testing, Qualification and CI](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Testing-Qualification-and-CI)
-  - [8.1 Release Qualification Harness](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Release-Qualification-Harness)
-  - [8.2 Launch Acceptance and Delivery Verification](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Launch-Acceptance-and-Delivery-Verification)
-  - [8.3 Beta Readiness and Launch Operations](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Beta-Readiness-and-Launch-Operations)
-  - [8.4 CI Workflows and CodeQL Security Analysis](https://github.com/QuanuX/Symphony/wiki/DeepWiki-CI-Workflows-and-CodeQL-Security-Analysis)
-- [9 Glossary](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Glossary)
+<details>
+<summary>Relevant source files</summary>
+
+The following files were used as context for generating this wiki page:
+
+- [.github/LAUNCH.md](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/.github/LAUNCH.md)
+- [.github/RELEASE-GATES.md](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/.github/RELEASE-GATES.md)
+- [README.md](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/README.md)
+- [assets/symphony-formal-specs.svg](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/assets/symphony-formal-specs.svg)
+- [assets/symphony-hero-terminal.svg](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/assets/symphony-hero-terminal.svg)
+- [assets/symphony-pillars-matrix.svg](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/assets/symphony-pillars-matrix.svg)
+- [knowledge/skvi/INDEX.md](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/knowledge/skvi/INDEX.md)
+- [knowledge/sov/SSH-CARRIER.md](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/knowledge/sov/SSH-CARRIER.md)
+- [modules/sbv-engine/M2-M3-READINESS.json](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/modules/sbv-engine/M2-M3-READINESS.json)
+- [modules/sbv-engine/M3-QUALIFICATION.md](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/modules/sbv-engine/M3-QUALIFICATION.md)
+- [tests/launch-acceptance/README.md](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/tests/launch-acceptance/README.md)
+- [tests/launch-acceptance/prepare-review.cmake](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/tests/launch-acceptance/prepare-review.cmake)
+- [tools/qxctl/COMMANDS.json](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/tools/qxctl/COMMANDS.json)
+- [tools/qxctl/FEATURES.md](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/tools/qxctl/FEATURES.md)
+- [tools/qxctl/MANIFEST.md](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/tools/qxctl/MANIFEST.md)
+- [tools/qxctl/cmd/qxctl/command_manifest_test.go](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/tools/qxctl/cmd/qxctl/command_manifest_test.go)
+
+</details>
+
+
+
+QuanuX Symphony is an open-source quantitative operating system (quantOS) designed for quantitative research, trading systems, and user-owned sovereign infrastructure [README.md:11-20](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/README.md?plain=1#L11-L20). It is built upon **VGAA (Vector-Graph Application Architecture)**, an architectural paradigm that organizes quantitative data, replay feeds, hardware and infrastructure knowledge, and administrative controls into distinct domain vectors operated by independently installable modules [README.md:19](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/README.md?plain=1#L19).
+
+```mermaid
+flowchart TD
+    subgraph Control["Administrative & Knowledge Spine (Cold Path)"]
+        QX["qxctl\n(tools/qxctl/cmd/qxctl/main.go)"]
+        KSC["Knowledge Session Coordinator\n(tools/qxctl/internal/knowledgelifecycle/executor.go)"]
+        VAL["symphony-validator\n(tools/symphony-validator/SPEC.md)"]
+    end
+
+    subgraph Governance["Identity, Authorization & Audit"]
+        SSIAG["SSIAG Daemon\n(modules/secure-identity-access-governance/)"]
+        STAV["STAV Audit Authority\n(modules/stav-protocol-go/)"]
+    end
+
+    subgraph Infra["Cloud, Hardware & Nodes"]
+        SCVSHV["SCV & SHV DuckDB Connectors\n(modules/shv-engine/)"]
+        SNVSOV["SNV Node Engines & SOV\n(modules/snv-engine/)"]
+    end
+
+    subgraph Quant["Quantitative Research & Backtest"]
+        SQV["SQV C++ SDKs & Engines\n(knowledge/sqv/)"]
+        SBV["SBV Native Backtest Engine\n(modules/sbv-engine/)"]
+    end
+
+    QX --> KSC & VAL
+    QX --> SSIAG & STAV
+    QX --> SCVSHV & SNVSOV
+    QX --> SQV & SBV
+    SSIAG --> STAV
+```
+*Diagram 1: Symphony Control and Domain Topology bridging natural language concepts to concrete code entities.*
+
+Sources: [README.md:11-60](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/README.md?plain=1#L11-L60), [tools/qxctl/cmd/qxctl/main.go:1](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/tools/qxctl/cmd/qxctl/main.go#L1), [modules/sbv-engine/M3-QUALIFICATION.md:1-30](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/modules/sbv-engine/M3-QUALIFICATION.md?plain=1#L1-L30)
+
+---
+
+## Core Architectural Concepts
+
+Symphony deviates from monolithic trading platforms by distributing responsibilities across bounded architectural constructs:
+
+- **Node, Habitat, Nest**: **Nodes** represent raw compute and hardware resources; **Habitats** condition the operating system and package environment; **Nests** encapsulate user-purpose quantitative workloads and execution strategies [assets/symphony-pillars-matrix.svg:16-24](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/assets/symphony-pillars-matrix.svg#L16-L24).
+- **Domain Vectors**: Explicit categorization protocols (such as `SBV`, `SQV`, `SHV`, `SNV`, `SCV`, `SOV`) that isolate domain boundaries, schemas, and verification requirements.
+- **Cold Administrative Path**: Administrative operations, session planning, lifecycle convergence, and validation execute strictly on a cold, deterministic path via `qxctl` [README.md:31-37](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/README.md?plain=1#L31-L37), separating management planes from active trading loops.
+
+```mermaid
+flowchart LR
+    NL[("Natural Language Domain\n'Inspect & Administer'")] --> QX["qxctl CLI\n(tools/qxctl/cmd/qxctl/commands.go)"]
+    QX --> CmdReg["Command Registry\n(tools/qxctl/internal/commandregistry/)"]
+    CmdReg --> Manifest["Command Manifest\n(tools/qxctl/COMMANDS.json)"]
+    Manifest --> NativeEngine["Native Engine Bindings\n(tools/qxctl/internal/knowledgeengine/)"]
+
+    subgraph CodeEntitySpace ["Code Entity Space"]
+        QX
+        CmdReg
+        Manifest
+        NativeEngine
+    end
+```
+*Diagram 2: Mapping Natural Language administrative intents to concrete Go code entities and command manifests.*
+
+Sources: [README.md:19](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/README.md?plain=1#L19), [tools/qxctl/COMMANDS.json:1-41](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/tools/qxctl/COMMANDS.json#L1-L41), [tools/qxctl/cmd/qxctl/command_manifest_test.go:16-52](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/tools/qxctl/cmd/qxctl/command_manifest_test.go#L16-L52)
+
+---
+
+## Repository Layout and Module Taxonomy
+
+The monorepo organizes its codebase into top-level functional directories: `modules/`, `libraries/`, `tools/`, `knowledge/`, `tests/`, and `cmake/`. Each functional module adheres to a standardized Contract Quad (`INTENT/MANIFEST/SKILL/SPEC`) documentation layout. 
+
+For full details on top-level directory structures, the complete vector naming scheme (`SBV`, `SQV`, `SHV`, `SNV`, `SCV`, `SOV`, `SSIAG`, `STAV`, `SACV`, `SAV`, `SEV`, `SODV`, `SSFV`, `SKVI`, `SCLV`), and the Contract Quad convention, see [Repository Layout and Module Taxonomy](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Repository-Layout-and-Module-Taxonomy).
+
+Sources: [README.md:1-104](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/README.md?plain=1#L1-L104), [knowledge/skvi/INDEX.md:1-45](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/knowledge/skvi/INDEX.md?plain=1#L1-L45)
+
+---
+
+## Getting Started and First Run
+
+Building Symphony from source requires a compatible C++26 toolchain, CMake 3.30+, and Go 1.26.5 [modules/sbv-engine/M3-QUALIFICATION.md:33-40](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/modules/sbv-engine/M3-QUALIFICATION.md?plain=1#L33-L40). The workspace uses a Go multi-module workspace (`go.work`) to manage dependencies across tools and libraries, along with automated CMake integration maps.
+
+For complete build instructions, CMake dependency maps, Go workspace configuration, and first-run security policies, see [Getting Started and First Run](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Getting-Started-and-First-Run).
+
+Sources: [README.md:15](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/README.md?plain=1#L15), [modules/sbv-engine/M3-QUALIFICATION.md:33-53](https://github.com/QuanuX/Symphony/blob/1033d7c8c06d812724ae99dcf91030638c710cad/modules/sbv-engine/M3-QUALIFICATION.md?plain=1#L33-L53)
+
 <!-- END Symphony DeepWiki index -->
