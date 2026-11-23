@@ -1,1 +1,44 @@
-Explore the [Symphony documentation on DeepWiki](https://deepwiki.com/QuanuX/Symphony).
+<!-- BEGIN Symphony DeepWiki index -->
+<!-- DeepWiki snapshot 6c4f4d8de80a4987e4e32bc095c065c64bd12722eaa15039839aefe5f9f12b50 citation-commit 1033d7c8c06d812724ae99dcf91030638c710cad -->
+## Symphony documentation
+
+Explore Symphony’s architecture, tools, and release process. These pages are synchronized from [DeepWiki](https://deepwiki.com/QuanuX/Symphony).
+
+- [1 Overview](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Overview)
+  - [1.1 Repository Layout and Module Taxonomy](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Repository-Layout-and-Module-Taxonomy)
+  - [1.2 Getting Started and First Run](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Getting-Started-and-First-Run)
+- [2 Knowledge Governance Vectors](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Knowledge-Governance-Vectors)
+  - [2.1 SKVI: Source Knowledge Vector Index](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SKVI-Source-Knowledge-Vector-Index)
+  - [2.2 SCLV: Change Log Vector Ledger](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SCLV-Change-Log-Vector-Ledger)
+  - [2.3 SSFV Feature Registry and Feature Administration Profile](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SSFV-Feature-Registry-and-Feature-Administration-Profile)
+  - [2.4 SODV Publication Truth and symphony-validator](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SODV-Publication-Truth-and-symphony-validator)
+- [3 SBV: Simulation and Backtest Engine](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SBV-Simulation-and-Backtest-Engine)
+  - [3.1 Engine Architecture: dispatch, result sealing, experiments](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Engine-Architecture-dispatch-result-sealing-experiments)
+  - [3.2 Datasets, Partitioned Results, and Resource Admission](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Datasets-Partitioned-Results-and-Resource-Admission)
+  - [3.3 SBV Clients, Schemas and Qualification](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SBV-Clients-Schemas-and-Qualification)
+- [4 qxctl Administrative CLI](https://github.com/QuanuX/Symphony/wiki/DeepWiki-qxctl-Administrative-CLI)
+  - [4.1 Command Registry and CommandSpec Model](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Command-Registry-and-CommandSpec-Model)
+  - [4.2 Knowledge Engine Bindings and Install Receipts](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Knowledge-Engine-Bindings-and-Install-Receipts)
+  - [4.3 Lifecycle Apply: Planning and Convergence](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Lifecycle-Apply-Planning-and-Convergence)
+  - [4.4 SOV Remote Carriers: SSH and Transport Profiles](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SOV-Remote-Carriers-SSH-and-Transport-Profiles)
+- [5 Security: Identity, Credentials and Audit](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Security-Identity-Credentials-and-Audit)
+  - [5.1 SSIAG Daemon: Server, Credential Admission and Dispatch](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SSIAG-Daemon-Server-Credential-Admission-and-Dispatch)
+  - [5.2 Platform Credential Providers](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Platform-Credential-Providers)
+  - [5.3 STAV Append Authority and Package Lifecycle](https://github.com/QuanuX/Symphony/wiki/DeepWiki-STAV-Append-Authority-and-Package-Lifecycle)
+- [6 Domain Vector Engines and Adapters](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Domain-Vector-Engines-and-Adapters)
+  - [6.1 SQV: Quantitative Data Vectors](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SQV-Quantitative-Data-Vectors)
+  - [6.2 SHV and SCV: Hardware and Source Knowledge Graphs](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SHV-and-SCV-Hardware-and-Source-Knowledge-Graphs)
+  - [6.3 SNV Node Engines and Observers](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SNV-Node-Engines-and-Observers)
+  - [6.4 SOV Cloudflare Adapter](https://github.com/QuanuX/Symphony/wiki/DeepWiki-SOV-Cloudflare-Adapter)
+  - [6.5 Broker Adapters and Shared Libraries](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Broker-Adapters-and-Shared-Libraries)
+- [7 Build, Packaging and Release Engineering](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Build-Packaging-and-Release-Engineering)
+  - [7.1 CMake Infrastructure and Install Receipts](https://github.com/QuanuX/Symphony/wiki/DeepWiki-CMake-Infrastructure-and-Install-Receipts)
+  - [7.2 MVP Dependency Map and Installed Projection](https://github.com/QuanuX/Symphony/wiki/DeepWiki-MVP-Dependency-Map-and-Installed-Projection)
+  - [7.3 Release Candidates, Delivery Sets and Signing](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Release-Candidates-Delivery-Sets-and-Signing)
+- [8 Testing, Qualification and CI](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Testing-Qualification-and-CI)
+  - [8.1 Release Qualification Harness](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Release-Qualification-Harness)
+  - [8.2 Launch Acceptance and Delivery Verification](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Launch-Acceptance-and-Delivery-Verification)
+  - [8.3 Beta Readiness and Launch Operations](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Beta-Readiness-and-Launch-Operations)
+  - [8.4 CI Workflows and CodeQL Security Analysis](https://github.com/QuanuX/Symphony/wiki/DeepWiki-CI-Workflows-and-CodeQL-Security-Analysis)
+- [9 Glossary](https://github.com/QuanuX/Symphony/wiki/DeepWiki-Glossary)
+<!-- END Symphony DeepWiki index -->
